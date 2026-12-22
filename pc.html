@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>電腦與配件｜AeroTech 3C 旗艦館</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="content-layer">
+    <header class="apple-nav">
+      <div class="nav-inner">
+        <a href="index.html" class="brand-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2.2">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+          <span>AeroTech</span>
+        </a>
+
+        <nav class="nav-links" aria-label="主導覽列">
+          <a href="promo.html" class="nav-link ">優惠項目</a>
+<a href="index.html" class="nav-link ">首頁</a>
+<a href="phone.html" class="nav-link ">手機</a>
+<a href="pc.html" class="nav-link active">電腦與配件</a>
+<a href="3C Electronics.html" class="nav-link ">3C家電</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="pill-btn" onclick="cycleBgMode()">
+            <span id="bg-mode-label">互動背景：標準</span>
+          </button>
+          <button type="button" class="pill-btn cart-btn" onclick="toggleCart(true)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 01-8 0"/>
+            </svg>
+            <span>購物袋</span>
+            <span class="cart-badge" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="sub-bar">
+      <div class="sub-bar-inner">
+        <div class="breadcrumb">
+          <a href="index.html">首頁</a> &nbsp;/&nbsp; <span>電腦與配件</span>
+        </div>
+        <div>全館享 12 期零利率・結帳輸入 <strong>APPLE2026</strong> 享 9 折</div>
+      </div>
+    </div>
+
+    
+<section class="hero-section">
+  <div class="hero-eyebrow">PC HARDWARE & PERIPHERALS</div>
+  <h1 class="hero-title">電腦與配件館</h1>
+  <p class="hero-subtitle">涵蓋核心電腦硬體與專業桌面周邊配件，點選「螢幕」可進一步篩選 ASUS、AOC、ROG 與 Acer 顯示器。</p>
+</section>
+
+<main class="container">
+  <div class="filter-panel">
+    <div class="filter-row">
+      <span class="filter-label">電腦硬體</span>
+      <button type="button" class="chip active" data-cat="all" onclick="selectPcCategory('all', this)">全部電腦與配件</button>
+      <button type="button" class="chip" data-cat="顯示卡" onclick="selectPcCategory('顯示卡', this)">顯示卡</button>
+      <button type="button" class="chip" data-cat="cpu" onclick="selectPcCategory('cpu', this)">CPU 處理器</button>
+      <button type="button" class="chip" data-cat="ram" onclick="selectPcCategory('ram', this)">RAM 記憶體</button>
+      <button type="button" class="chip" data-cat="電源" onclick="selectPcCategory('電源', this)">電源供應器</button>
+      <button type="button" class="chip" data-cat="機殼" onclick="selectPcCategory('機殼', this)">機殼</button>
+    </div>
+
+    <div class="filter-row">
+      <span class="filter-label">電腦配件</span>
+      <button type="button" class="chip" data-cat="滑鼠" onclick="selectPcCategory('滑鼠', this)">滑鼠</button>
+      <button type="button" class="chip" data-cat="耳機" onclick="selectPcCategory('耳機', this)">耳機</button>
+      <button type="button" class="chip" data-cat="喇叭" onclick="selectPcCategory('喇叭', this)">喇叭</button>
+      <button type="button" class="chip" data-cat="螢幕" onclick="selectPcCategory('螢幕', this)">螢幕</button>
+      <button type="button" class="chip" data-cat="儲存裝置" onclick="selectPcCategory('儲存裝置', this)">儲存裝置</button>
+      <button type="button" class="chip" data-cat="網路設備" onclick="selectPcCategory('網路設備', this)">網路設備</button>
+      <button type="button" class="chip" data-cat="桌面周邊" onclick="selectPcCategory('桌面周邊', this)">桌面周邊</button>
+      <button type="button" class="chip" data-cat="視訊設備" onclick="selectPcCategory('視訊設備', this)">視訊設備</button>
+    </div>
+
+    <div id="monitor-brand-box" class="nested-monitor-box">
+      <span class="filter-label">製造廠商</span><div id="pc-brand-options" class="version-options"></div>
+    </div>
+  </div>
+
+  <div id="pc-grid" class="product-grid"></div>
+</main>
+
+
+    <footer>
+      <div class="footer-inner">
+        <div>© 2026 AeroTech 3C 旗艦館. 極簡黑白灰科技美學設計。</div>
+        <div class="footer-links">
+          <a href="promo.html">優惠項目</a>
+          <a href="index.html">首頁</a>
+          <a href="phone.html">手機</a>
+          <a href="pc.html">電腦與配件</a>
+          <a href="3C Electronics.html">3C家電</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-overlay" class="cart-overlay" onclick="toggleCart(false)"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="購物袋">
+    <div class="cart-header">
+      <h3>購物袋</h3>
+      <button type="button" class="close-cart" onclick="toggleCart(false)">✕</button>
+    </div>
+    <div id="cart-items-list" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="promo-code-box">
+        <input id="promo-input" type="text" class="promo-code-input" placeholder="輸入代碼 APPLE2026 或 BLACK1000" />
+        <button type="button" class="pill-btn" onclick="applyPromo()">套用</button>
+      </div>
+      <div class="cart-summary-row">
+        <span>商品小計</span>
+        <span id="cart-subtotal">NT$ 0</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>優惠折抵</span>
+        <span id="cart-discount">NT$ 0</span>
+      </div>
+      <div class="cart-total-row">
+        <span>總計</span>
+        <span id="cart-total">NT$ 0</span>
+      </div>
+      <button type="button" class="btn-primary" style="width:100%; justify-content:center;" onclick="checkoutCart()">立即結帳</button>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+let currentPcCat="all",currentMonitorBrand="all";
+function selectPcCategory(cat,btn){currentPcCat=cat;currentMonitorBrand="all";document.querySelectorAll(".filter-row .chip").forEach(c=>c.classList.remove("active"));if(btn)btn.classList.add("active");renderPcGrid();}
+function selectMonitorBrand(brand,btn){currentMonitorBrand=brand;document.querySelectorAll("#pc-brand-options .chip").forEach(c=>c.classList.remove("active"));if(btn)btn.classList.add("active");renderPcGrid();}
+function renderPcGrid(){
+ const scoped=PRODUCTS.filter(p=>p.page==="pc"&&(currentPcCat==="all"||p.category===currentPcCat));
+ const brands=[...new Set(scoped.map(p=>p.brand).filter(Boolean))].sort();
+ document.getElementById("monitor-brand-box").classList.toggle("visible",currentPcCat!=="all"&&brands.length>0);
+ document.getElementById("pc-brand-options").innerHTML=`<button class="chip ${currentMonitorBrand==="all"?"active":""}" onclick="selectMonitorBrand('all',this)">全部廠商</button>`+brands.map(b=>`<button class="chip ${currentMonitorBrand===b?"active":""}" onclick="selectMonitorBrand('${b}',this)">${b}</button>`).join("");
+ document.getElementById("pc-grid").innerHTML=scoped.filter(p=>currentMonitorBrand==="all"||p.brand===currentMonitorBrand).map(renderProductCard).join("");
+}
+document.addEventListener("DOMContentLoaded",renderPcGrid);
+</script>

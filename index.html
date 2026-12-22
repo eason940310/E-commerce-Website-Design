@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>首頁｜AeroTech 3C 旗艦館</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="content-layer">
+    <header class="apple-nav">
+      <div class="top-utility-bar">
+  <div class="marquee-container" aria-label="Announcement">
+    <div class="marquee-track" id="marquee-text">
+      歡迎光臨 3C 旗艦館！全館滿額免運中，限時優惠進行中！
+    </div>
+  </div>
+  <div class="lang-switcher">
+    <button type="button" data-lang="zh" class="lang-btn active">繁中</button>
+    <button type="button" data-lang="en" class="lang-btn">EN</button>
+    <button type="button" data-lang="ja" class="lang-btn">日本語</button>
+  </div>
+</div>
+      <div class="nav-inner">
+        <a href="index.html" class="brand-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2.2">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+          <span>AeroTech</span>
+        </a>
+
+        <nav class="nav-links" aria-label="主導覽列">
+          <a href="promo.html" class="nav-link ">優惠項目</a>
+<a href="index.html" class="nav-link active">首頁</a>
+<a href="phone.html" class="nav-link ">手機</a>
+<a href="pc.html" class="nav-link ">電腦與配件</a>
+<a href="3C Electronics.html" class="nav-link ">3C家電</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="pill-btn" onclick="cycleBgMode()">
+            <span id="bg-mode-label">互動背景：標準</span>
+          </button>
+          <button type="button" class="pill-btn cart-btn" onclick="toggleCart(true)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 01-8 0"/>
+            </svg>
+            <span>購物袋</span>
+            <span class="cart-badge" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="sub-bar">
+      <div class="sub-bar-inner">
+        <div class="breadcrumb">
+          <a href="index.html">首頁</a> &nbsp;/&nbsp; <span>首頁總覽</span>
+        </div>
+        <div>全館享 12 期零利率・結帳輸入 <strong>APPLE2026</strong> 享 9 折</div>
+      </div>
+    </div>
+
+    
+<section class="hero-section">
+  <div class="hero-eyebrow">AEROTECH FLAGSHIP STORE</div>
+  <h1 class="hero-title">極簡美學，旗艦科技。</h1>
+  <p class="hero-subtitle">從新一代鈦金屬旗艦手機、頂規電腦硬體與高刷新螢幕，到一級能效智慧家電，打造純粹且精準的數位生活體驗。</p>
+  <div class="hero-cta-group">
+    <a href="promo.html" class="btn-primary">探索本季優惠項目</a>
+    <a href="phone.html" class="btn-secondary">選購旗艦手機</a>
+  </div>
+</section>
+
+<main class="container">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">四大專館導覽</h2>
+      <p class="section-sub">完整串聯獨立分類頁面，支援多品牌篩選與規格版本切換。</p>
+    </div>
+  </div>
+
+  <div class="portal-grid">
+    <a href="promo.html" class="portal-card">
+      <div>
+        <span class="brand-tag">SPECIAL OFFERS</span>
+        <h3>優惠項目專區</h3>
+        <p>全館現折禮遇、加碼贈品與一級能效節能補助商品一覽。</p>
+      </div>
+      <span class="portal-link-text">立即查看優惠 →</span>
+    </a>
+
+    <a href="phone.html" class="portal-card">
+      <div>
+        <span class="brand-tag">SMARTPHONES</span>
+        <h3>手機旗艦館</h3>
+        <p>涵蓋 Apple、Samsung、Google、小米、SONY、ASUS 全系列容量版本。</p>
+      </div>
+      <span class="portal-link-text">進入手機館 →</span>
+    </a>
+
+    <a href="pc.html" class="portal-card">
+      <div>
+        <span class="brand-tag">PC & ACCESSORIES</span>
+        <h3>電腦與配件館</h3>
+        <p>顯示卡、CPU、RAM、電源、機殼，以及滑鼠、耳機、喇叭與多品牌螢幕。</p>
+      </div>
+      <span class="portal-link-text">進入電腦與配件館 →</span>
+    </a>
+
+    <a href="3C Electronics.html" class="portal-card">
+      <div>
+        <span class="brand-tag">HOME APPLIANCES</span>
+        <h3>3C家電生活館</h3>
+        <p>日系多門變頻冰箱、沸石洗碗機與 Mini LED / OLED 智慧顯示器。</p>
+      </div>
+      <span class="portal-link-text">進入3C家電館 →</span>
+    </a>
+  </div>
+
+  <div class="dark-banner">
+    <div class="hero-eyebrow">PRO PERFORMANCE</div>
+    <h2>全新世代運算與顯示工藝</h2>
+    <p>結合次世代 3D V-Cache 處理器、GDDR7 顯示卡與 240Hz QD-OLED 顯示器，釋放無妥協的創作與電競潛能。</p>
+    <a href="pc.html" class="btn-white">探索電腦與配件</a>
+  </div>
+
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">本週熱門精選</h2>
+      <p class="section-sub">直接切換容量、顏色與規格版本，即時加入購物袋。</p>
+    </div>
+    <a href="promo.html" class="btn-secondary">查看全部優惠</a>
+  </div>
+
+  <div id="home-featured-grid" class="product-grid"></div>
+</main>
+
+
+    <footer>
+      <div class="footer-inner">
+        <div>© 2026 AeroTech 3C 旗艦館. 極簡黑白灰科技美學設計。</div>
+        <div class="footer-links">
+          <a href="promo.html">優惠項目</a>
+          <a href="index.html">首頁</a>
+          <a href="phone.html">手機</a>
+          <a href="pc.html">電腦與配件</a>
+          <a href="3C Electronics.html">3C家電</a>
+          <div class="visitor-counter">
+  <span data-i18n="visitorLabel">累計訪客數：</span>
+  <span id="visitor-count" class="visitor-number">00000</span>
+</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-overlay" class="cart-overlay" onclick="toggleCart(false)"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="購物袋">
+    <div class="cart-header">
+      <h3>購物袋</h3>
+      <button type="button" class="close-cart" onclick="toggleCart(false)">✕</button>
+    </div>
+    <div id="cart-items-list" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="promo-code-box">
+        <input id="promo-input" type="text" class="promo-code-input" placeholder="輸入代碼 APPLE2026 或 BLACK1000" />
+        <button type="button" class="pill-btn" onclick="applyPromo()">套用</button>
+      </div>
+      <div class="cart-summary-row">
+        <span>商品小計</span>
+        <span id="cart-subtotal">NT$ 0</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>優惠折抵</span>
+        <span id="cart-discount">NT$ 0</span>
+      </div>
+      <div class="cart-total-row">
+        <span>總計</span>
+        <span id="cart-total">NT$ 0</span>
+      </div>
+      <button type="button" class="btn-primary" style="width:100%; justify-content:center;" onclick="checkoutCart()">立即結帳</button>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const featured = PRODUCTS.filter(p => p.isPromo).slice(0, 6);
+  document.getElementById("home-featured-grid").innerHTML = featured.map(renderProductCard).join("");
+});
+</script>
+</body>
+</html>
